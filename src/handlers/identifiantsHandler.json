@@ -1,0 +1,20 @@
+{
+  "channels": {
+    "logsTutoriel": "1398909834388176916",
+    "logsTicket": "1409804073858760806",
+    "logsAdministration": "1409928328864858214"
+  },
+  "roles": {
+    "administration": "1408866401430540408",
+    "moderation": "1409491375812120656",
+    "gestionTicket": "1409508547120726016",
+    "support": "1410569755789758535",
+    "membre": "1398973780335919167",
+  },
+  "categories": {
+    "tickets": "1408455894936846439",
+    "tutoriel": "1398295349650653204",
+    "Tickets-a-garder": "1409836062825779340",
+    "Tickets-non-importants": "1409836178990960671"
+  }
+}
